@@ -1,0 +1,5 @@
+# Skutečné nastavení (e-mail, klíč) – v repozitáři je jen config.example.php
+config.php
+
+# Stav, zámek a log z běhu
+data/
